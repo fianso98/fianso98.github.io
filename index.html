@@ -19,15 +19,15 @@
 {"@context":"https://schema.org","@type":"Person","name":"Sofiane Afir","jobTitle":"Lead Backend Engineer","url":"https://fianso98.github.io/","email":"mailto:sofiane_afir@live.fr","address":{"@type":"PostalAddress","addressLocality":"Algiers","addressCountry":"DZ"},"knowsLanguage":["ar","fr","en"],"knowsAbout":["Node.js","TypeScript","NestJS","Microservices","Microsoft Azure","PostgreSQL","MongoDB","Redis"],"sameAs":["https://www.linkedin.com/in/sofiane-afir-26a037185/","https://github.com/fianso98"]}
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#eef2f1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121a22" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ECEFE8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141813" media="(prefers-color-scheme: dark)">
 <script>
   document.documentElement.classList.add("js");
   try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -35,17 +35,17 @@
 
 <header class="top">
   <div class="top-in">
-    <a class="mark" href="#top" aria-label="Sofiane Afir, back to top">sa</a>
+    <a class="mark" href="#top" aria-label="Sofiane Afir, back to top">~/sofiane-afir</a>
     <nav aria-label="Sections">
       <a href="#work">Work</a>
-      <a href="#earlier">Earlier projects</a>
+      <a href="#earlier">Earlier</a>
       <a href="#skills">Skills</a>
       <a href="#background">Background</a>
       <a href="#contact">Contact</a>
       <span class="nav-ind" aria-hidden="true"></span>
     </nav>
     <div class="top-tools">
-      <span class="avail"><span class="avail-dot" aria-hidden="true"></span>Open to new roles</span>
+      <a class="top-cta" href="mailto:sofiane_afir@live.fr">Email me</a>
       <button class="theme" type="button" aria-label="Switch to dark theme">
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -57,73 +57,54 @@
 
 <main id="main">
   <section class="hero" id="top">
-    <div class="intro">
-      <h1><span class="w"><span>Sofiane</span></span> <span class="w"><span>Afir</span></span></h1>
-      <p class="title">Lead backend engineer</p>
-      <p class="lede">I design and run Node.js, TypeScript and NestJS microservices on Azure for production platforms that handle sensitive personal data, from access control to data sync between systems.</p>
-      <p class="where">Based in Algiers (UTC+1)<span class="clock" hidden>, where it’s <time id="clock"></time> right now</span>. Leading a development team since 2024. I work in English and French.</p>
-      <ul class="links">
-        <li><a class="btn primary" href="mailto:sofiane_afir@live.fr">Email me</a></li>
-        <li><a class="btn" href="Sofiane_Afir_CV.pdf" download>Download CV</a></li>
-        <li><a class="btn" href="https://www.linkedin.com/in/sofiane-afir-26a037185/" rel="me">LinkedIn</a></li>
-        <li><a class="btn" href="https://github.com/fianso98" rel="me">GitHub</a></li>
-      </ul>
+    <div class="hero-head">
+      <div>
+        <h1><span class="w"><span>Sofiane</span></span> <span class="w"><span>Afir</span></span></h1>
+        <p class="title">Lead backend engineer in Algiers</p>
+      </div>
+      <p class="lede">I design and run Node.js, TypeScript and NestJS microservices on Azure for platforms that handle sensitive personal data. Here is my career the way I read production: as a log.</p>
     </div>
 
-    <figure class="trace" aria-labelledby="trace-cap">
-      <figcaption id="trace-cap">
-        <span class="trace-title">Career, as a request trace</span>
-        <span class="trace-meta">Hover to scrub, click a span to jump</span>
-      </figcaption>
-      <ol class="spans" data-from="2016-01" data-to="2027-01">
-        <li class="span edu" data-start="2016-09" data-end="2021-06" data-depth="0">
-          <a class="name" href="#background">msc.software-eng</a>
-          <span class="svc">Saad Dahlab University, Blida</span>
-          <span class="bar"></span><span class="dur">2016–2021</span>
-        </li>
-        <li class="span" data-start="2022-02" data-end="now" data-depth="0">
-          <a class="name" href="#earlier">aventique</a>
-          <span class="svc">Software engineer</span>
-          <span class="bar"></span><span class="dur">2022–now</span>
-        </li>
-        <li class="span sub" data-start="2022-02" data-end="2022-11" data-depth="1">
-          <a class="name" href="#bymov">bymov</a>
-          <span class="svc">Fashion marketplace</span>
-          <span class="bar"></span><span class="dur">9 mo</span>
-        </li>
-        <li class="span sub" data-start="2022-11" data-end="2023-07" data-depth="1">
-          <a class="name" href="#koom">koom</a>
-          <span class="svc">Drinks subscription app</span>
-          <span class="bar"></span><span class="dur">8 mo</span>
-        </li>
-        <li class="span sub" data-start="2023-07" data-end="2023-10" data-depth="1">
-          <a class="name" href="#social">social-media</a>
-          <span class="svc">NestJS social platform</span>
-          <span class="bar"></span><span class="dur">3 mo</span>
-        </li>
-        <li class="span sub" data-start="2023-10" data-end="2024-01" data-depth="1">
-          <a class="name" href="#tbwa">tbwa</a>
-          <span class="svc">News curation platform</span>
-          <span class="bar"></span><span class="dur">2 mo</span>
-        </li>
-        <li class="span sub hot" data-start="2024-02" data-end="now" data-depth="1">
-          <a class="name" href="#work">clariane.offshore</a>
-          <span class="svc">Lead developer</span>
-          <span class="bar"></span><span class="dur">2024–now</span>
-        </li>
-      </ol>
-      <div class="axis" aria-hidden="true"></div>
-      <div class="track" aria-hidden="true">
-        <div class="now"><span>now</span></div>
-        <div class="playhead"><span></span></div>
-        <div class="cursor"><span></span></div>
+    <figure class="log" aria-labelledby="log-cap">
+      <figcaption id="log-cap" class="visually-hidden">Career log, from 2016 to today</figcaption>
+      <div class="log-bar">
+        <div class="levels" role="group" aria-label="Show lines by type">
+          <button type="button" class="lv" data-level="all" aria-pressed="true">all</button>
+          <button type="button" class="lv lv-deploy" data-level="deploy" aria-pressed="false">deploy</button>
+          <button type="button" class="lv lv-ship" data-level="ship" aria-pressed="false">ship</button>
+          <button type="button" class="lv lv-learn" data-level="learn" aria-pressed="false">learn</button>
+        </div>
+        <label class="filter">filter
+          <input type="search" id="log-filter" placeholder="nestjs, stripe…" autocomplete="off" spellcheck="false">
+        </label>
+        <p class="stream"><span class="live" aria-hidden="true"></span><span class="count">9 lines</span><span class="clock" hidden>Algiers <time id="clock"></time></span></p>
       </div>
+      <ol class="lines">
+        <li class="ln" data-level="learn" data-href="#background"><span class="ts">2016-09</span><span class="lvl">learn</span><span class="svc">blida</span><span class="msg">started a master's in software engineering</span></li>
+        <li class="ln" data-level="learn" data-href="#background"><span class="ts">2021-06</span><span class="lvl">learn</span><span class="svc">blida</span><span class="msg">graduated, master's degree (WES: Canadian equivalent)</span></li>
+        <li class="ln" data-level="deploy" data-href="#earlier"><span class="ts">2022-02</span><span class="lvl">deploy</span><span class="svc">aventique</span><span class="msg">joined as software engineer</span></li>
+        <li class="ln" data-level="ship" data-href="#bymov"><span class="ts">2022-02</span><span class="lvl">ship</span><span class="svc">bymov</span><span class="msg">marketplace backend: real-time chat, Mangopay, FFmpeg jobs</span></li>
+        <li class="ln" data-level="ship" data-href="#koom"><span class="ts">2022-11</span><span class="lvl">ship</span><span class="svc">koom</span><span class="msg">Stripe subscriptions, partner back-office, Flutter client</span></li>
+        <li class="ln" data-level="ship" data-href="#social"><span class="ts">2023-07</span><span class="lvl">ship</span><span class="svc">social</span><span class="msg">NestJS API with Socket.IO messaging and a React chat</span></li>
+        <li class="ln" data-level="ship" data-href="#tbwa"><span class="ts">2023-10</span><span class="lvl">ship</span><span class="svc">tbwa</span><span class="msg">reliable scraping, filters, background media uploads</span></li>
+        <li class="ln" data-level="deploy" data-href="#work"><span class="ts">2024-02</span><span class="lvl">deploy</span><span class="svc">clariane</span><span class="msg">lead developer: NestJS microservices on Azure, Korall and more</span></li>
+        <li class="ln ln-status" data-level="status" data-href="#contact"><span class="ts" id="now-ts">now</span><span class="lvl">status</span><span class="svc">sofiane</span><span class="msg">open to new roles, remote or on-site</span></li>
+      </ol>
+      <p class="empty" hidden>No lines match. <button type="button" class="clear">Clear filter</button></p>
     </figure>
+
+    <ul class="links">
+      <li><a class="btn primary" href="mailto:sofiane_afir@live.fr">Email me</a></li>
+      <li><a class="btn" href="Sofiane_Afir_CV.pdf" download>Download CV</a></li>
+      <li><a class="btn" href="https://www.linkedin.com/in/sofiane-afir-26a037185/" rel="me">LinkedIn</a></li>
+      <li><a class="btn" href="https://github.com/fianso98" rel="me">GitHub</a></li>
+    </ul>
   </section>
 
   <section id="work" class="block">
     <div class="head">
-      <h2>Clariane</h2>
+      <p class="cmd" aria-hidden="true"><span class="ps">$</span> <span class="typed">cat work/clariane.md</span></p>
+      <h2>Now: Clariane</h2>
       <p>Employed by Aventique, working for Clariane since February 2024</p>
     </div>
     <div class="body">
@@ -143,53 +124,39 @@
           <dt>Korall <span class="role">Lead developer</span></dt>
           <dd>Resident stay and administration platform: stays, billing and payments, contracts, document generation, financial assistance and contacts. I lead backend and frontend, make the architecture calls, review code and coordinate the work.</dd>
         </div>
-        <div class="product">
-          <dt>Korian Family</dt>
-          <dd>Secure APIs connecting residents, families and caregivers across facilities in France.</dd>
-        </div>
-        <div class="product">
-          <dt>Petits-fils</dt>
-          <dd>Home-care mobile app backend: scheduling, notifications, time tracking and payroll integrations.</dd>
-        </div>
-        <div class="product">
-          <dt>Koala</dt>
-          <dd>Digital companion for care staff: admin tasks, quality procedures and information sharing between facilities.</dd>
-        </div>
-        <div class="product">
-          <dt>OhActiv</dt>
-          <dd>Services for planning senior activities and delivering them to residents.</dd>
-        </div>
-        <div class="product">
-          <dt>E-lio</dt>
-          <dd>Microservice integrations for healthcare and service apps and their mobile clients.</dd>
-        </div>
+        <div class="product"><dt>Korian Family</dt><dd>Secure APIs connecting residents, families and caregivers across facilities in France.</dd></div>
+        <div class="product"><dt>Petits-fils</dt><dd>Home-care mobile app backend: scheduling, notifications, time tracking and payroll integrations.</dd></div>
+        <div class="product"><dt>Koala</dt><dd>Digital companion for care staff: admin tasks, quality procedures and information sharing between facilities.</dd></div>
+        <div class="product"><dt>OhActiv</dt><dd>Services for planning senior activities and delivering them to residents.</dd></div>
+        <div class="product"><dt>E-lio</dt><dd>Microservice integrations for healthcare and service apps and their mobile clients.</dd></div>
       </dl>
     </div>
   </section>
 
   <section id="earlier" class="block">
     <div class="head">
+      <p class="cmd" aria-hidden="true"><span class="ps">$</span> <span class="typed">ls work/2022-2024</span></p>
       <h2>Earlier projects</h2>
       <p>Aventique client work, February 2022 to January 2024</p>
     </div>
     <div class="body">
       <article class="proj" id="bymov">
-        <h3>BYMOV</h3>
+        <h3>BYMOV <span class="when">2022</span></h3>
         <p>A social marketplace for second-hand fashion. I built the backend: accounts, posts with video upload and thumbnails, likes, comments, real-time chat over Socket.IO, Mangopay payments, Mondial Relay shipping, and FFmpeg video processing in background jobs. Plus the admin back-office.</p>
         <p class="stack">Laravel, Node.js, Socket.IO, Mangopay, FFmpeg, MySQL</p>
       </article>
       <article class="proj" id="koom">
-        <h3>KOOM</h3>
+        <h3>KOOM <span class="when">2022–2023</span></h3>
         <p>A subscription app for a daily drink at partner bars and cafés. Backend for accounts, partners, events and Stripe subscriptions; Flutter work on push notifications, maps and payments; and a back-office to manage partners and benefits.</p>
         <p class="stack">Laravel, Stripe, Flutter, Livewire, Vue.js, MySQL</p>
       </article>
       <article class="proj" id="social">
-        <h3>Social platform</h3>
+        <h3>Social platform <span class="when">2023</span></h3>
         <p>Extended a NestJS API for posts, friends, comments and profiles, added real-time messaging with Socket.IO, and built the chat UI in React.</p>
         <p class="stack">NestJS, Socket.IO, React, Tailwind CSS</p>
       </article>
       <article class="proj" id="tbwa">
-        <h3>TBWA news platform</h3>
+        <h3>TBWA news platform <span class="when">2023</span></h3>
         <p>Made article scraping reliable again, added tag and category filtering, and moved media uploads to background processing.</p>
         <p class="stack">Laravel, Symfony scraper, Livewire</p>
       </article>
@@ -198,44 +165,25 @@
 
   <section id="skills" class="block">
     <div class="head">
+      <p class="cmd" aria-hidden="true"><span class="ps">$</span> <span class="typed">cat skills.txt</span></p>
       <h2>Skills</h2>
       <p>Most-used first. Pick one to see where I’ve used it.</p>
-      <p class="skill-where" aria-live="polite"></p>
+      <div class="grep" aria-live="polite"></div>
     </div>
     <div class="body skills">
-      <div class="group">
-        <h3>Backend</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Node.js</button></li><li><button type="button" class="chip" aria-pressed="false">TypeScript</button></li><li><button type="button" class="chip" aria-pressed="false">NestJS</button></li><li><button type="button" class="chip" aria-pressed="false">Express</button></li><li><button type="button" class="chip" aria-pressed="false">REST APIs</button></li><li><button type="button" class="chip" aria-pressed="false">Microservices</button></li><li><button type="button" class="chip" aria-pressed="false">RBAC</button></li><li><button type="button" class="chip" aria-pressed="false">Socket.IO</button></li></ul>
-      </div>
-      <div class="group">
-        <h3>Data</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">PostgreSQL</button></li><li><button type="button" class="chip" aria-pressed="false">MongoDB</button></li><li><button type="button" class="chip" aria-pressed="false">Redis</button></li><li><button type="button" class="chip" aria-pressed="false">MySQL</button></li></ul>
-      </div>
-      <div class="group">
-        <h3>Cloud</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Azure Functions</button></li><li><button type="button" class="chip" aria-pressed="false">Service Bus</button></li><li><button type="button" class="chip" aria-pressed="false">API Management</button></li><li><button type="button" class="chip" aria-pressed="false">Key Vault</button></li><li><button type="button" class="chip" aria-pressed="false">Container Apps</button></li><li><button type="button" class="chip" aria-pressed="false">Docker</button></li><li><button type="button" class="chip" aria-pressed="false">Azure DevOps CI/CD</button></li><li><button type="button" class="chip" aria-pressed="false">Datadog</button></li></ul>
-      </div>
-      <div class="group">
-        <h3>Architecture</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Nx monorepos</button></li><li><button type="button" class="chip" aria-pressed="false">Event-driven systems</button></li><li><button type="button" class="chip" aria-pressed="false">Distributed systems</button></li><li><button type="button" class="chip" aria-pressed="false">Third-party integrations</button></li></ul>
-      </div>
-      <div class="group">
-        <h3>Frontend</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">React</button></li><li><button type="button" class="chip" aria-pressed="false">Redux Toolkit</button></li><li><button type="button" class="chip" aria-pressed="false">RTK Query</button></li><li><button type="button" class="chip" aria-pressed="false">Material UI</button></li></ul>
-      </div>
-      <div class="group">
-        <h3>Quality</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Jest</button></li><li><button type="button" class="chip" aria-pressed="false">TDD</button></li><li><button type="button" class="chip" aria-pressed="false">Code review</button></li></ul>
-      </div>
-      <div class="group">
-        <h3>Also</h3>
-        <ul class="chips"><li><button type="button" class="chip" aria-pressed="false">PHP</button></li><li><button type="button" class="chip" aria-pressed="false">Laravel</button></li><li><button type="button" class="chip" aria-pressed="false">Flutter</button></li><li><button type="button" class="chip" aria-pressed="false">Stripe</button></li><li><button type="button" class="chip" aria-pressed="false">Mangopay</button></li><li><button type="button" class="chip" aria-pressed="false">FFmpeg</button></li></ul>
-      </div>
+      <div class="group"><h3>Backend</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Node.js</button></li><li><button type="button" class="chip" aria-pressed="false">TypeScript</button></li><li><button type="button" class="chip" aria-pressed="false">NestJS</button></li><li><button type="button" class="chip" aria-pressed="false">Express</button></li><li><button type="button" class="chip" aria-pressed="false">REST APIs</button></li><li><button type="button" class="chip" aria-pressed="false">Microservices</button></li><li><button type="button" class="chip" aria-pressed="false">RBAC</button></li><li><button type="button" class="chip" aria-pressed="false">Socket.IO</button></li></ul></div>
+      <div class="group"><h3>Data</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">PostgreSQL</button></li><li><button type="button" class="chip" aria-pressed="false">MongoDB</button></li><li><button type="button" class="chip" aria-pressed="false">Redis</button></li><li><button type="button" class="chip" aria-pressed="false">MySQL</button></li></ul></div>
+      <div class="group"><h3>Cloud</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Azure Functions</button></li><li><button type="button" class="chip" aria-pressed="false">Service Bus</button></li><li><button type="button" class="chip" aria-pressed="false">API Management</button></li><li><button type="button" class="chip" aria-pressed="false">Key Vault</button></li><li><button type="button" class="chip" aria-pressed="false">Container Apps</button></li><li><button type="button" class="chip" aria-pressed="false">Docker</button></li><li><button type="button" class="chip" aria-pressed="false">Azure DevOps CI/CD</button></li><li><button type="button" class="chip" aria-pressed="false">Datadog</button></li></ul></div>
+      <div class="group"><h3>Architecture</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Nx monorepos</button></li><li><button type="button" class="chip" aria-pressed="false">Event-driven systems</button></li><li><button type="button" class="chip" aria-pressed="false">Distributed systems</button></li><li><button type="button" class="chip" aria-pressed="false">Third-party integrations</button></li></ul></div>
+      <div class="group"><h3>Frontend</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">React</button></li><li><button type="button" class="chip" aria-pressed="false">Redux Toolkit</button></li><li><button type="button" class="chip" aria-pressed="false">RTK Query</button></li><li><button type="button" class="chip" aria-pressed="false">Material UI</button></li></ul></div>
+      <div class="group"><h3>Quality</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">Jest</button></li><li><button type="button" class="chip" aria-pressed="false">TDD</button></li><li><button type="button" class="chip" aria-pressed="false">Code review</button></li></ul></div>
+      <div class="group"><h3>Also</h3><ul class="chips"><li><button type="button" class="chip" aria-pressed="false">PHP</button></li><li><button type="button" class="chip" aria-pressed="false">Laravel</button></li><li><button type="button" class="chip" aria-pressed="false">Flutter</button></li><li><button type="button" class="chip" aria-pressed="false">Stripe</button></li><li><button type="button" class="chip" aria-pressed="false">Mangopay</button></li><li><button type="button" class="chip" aria-pressed="false">FFmpeg</button></li></ul></div>
     </div>
   </section>
 
   <section class="block" id="background">
     <div class="head">
+      <p class="cmd" aria-hidden="true"><span class="ps">$</span> <span class="typed">cat about.txt</span></p>
       <h2>Background</h2>
     </div>
     <div class="body two">
@@ -251,6 +199,7 @@
   </section>
 
   <section id="contact" class="contact">
+    <p class="cmd" aria-hidden="true"><span class="ps">$</span> <span class="typed">./contact.sh</span></p>
     <h2>Let's talk</h2>
     <p>I'm open to backend and full-stack roles, remote or on-site. I'm in Algiers (UTC+1). Email is the quickest way to reach me.</p>
     <div class="mail-row">
@@ -258,7 +207,7 @@
       <button class="copy" type="button" data-copy="sofiane_afir@live.fr" hidden><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="copy-label">Copy email</span></button>
       <span class="copied" role="status" aria-live="polite"></span>
     </div>
-    <ul class="links">
+    <ul class="links quiet">
       <li><a href="Sofiane_Afir_CV.pdf" download>Download CV (PDF)</a></li>
       <li><a href="https://www.linkedin.com/in/sofiane-afir-26a037185/">LinkedIn</a></li>
       <li><a href="https://github.com/fianso98">GitHub</a></li>
@@ -267,7 +216,7 @@
 </main>
 
 <footer class="foot">
-  <p>Sofiane Afir, Algiers. Plain HTML and CSS, hosted on GitHub Pages. Updated December 2026.</p>
+  <p>Sofiane Afir, Algiers. Plain HTML, CSS and a little JavaScript, hosted on GitHub Pages. Updated December 2026.</p>
 </footer>
 
 <script src="site.js" defer></script>
